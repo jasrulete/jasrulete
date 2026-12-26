@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="268" viewBox="0 0 680 268" role="img" aria-labelledby="t d">
+<title id="t">jeric@portfolio terminal</title>
+<desc id="d">A terminal types whoami: Jeric Ashley Rulete, full-stack web developer in Cebu City, Philippines. Then cat status.txt: open to front-end and full-stack developer roles. Then ls -a, which lists a .secrets folder.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;font-size:15px}
+.a{opacity:0;animation:show .01s linear forwards}
+@keyframes show{to{opacity:1}}
+.cur{transform:translate(195px,225px);animation:move 5.11s step-end forwards,blink 1.06s step-end 5.11s infinite}
+@keyframes move{0.00%{transform:translate(24px,57px)}9.79%{transform:translate(195px,57px)}17.14%{transform:translate(204px,57px)}18.61%{transform:translate(213px,57px)}20.08%{transform:translate(222px,57px)}21.55%{transform:translate(231px,57px)}23.02%{transform:translate(240px,57px)}24.49%{transform:translate(249px,57px)}33.30%{transform:translate(24px,105px)}35.65%{transform:translate(24px,129px)}38.00%{transform:translate(195px,129px)}45.35%{transform:translate(204px,129px)}46.82%{transform:translate(213px,129px)}48.29%{transform:translate(222px,129px)}49.76%{transform:translate(231px,129px)}51.22%{transform:translate(240px,129px)}52.69%{transform:translate(249px,129px)}54.16%{transform:translate(258px,129px)}55.63%{transform:translate(267px,129px)}57.10%{transform:translate(276px,129px)}58.57%{transform:translate(285px,129px)}60.04%{transform:translate(294px,129px)}61.51%{transform:translate(303px,129px)}62.98%{transform:translate(312px,129px)}64.45%{transform:translate(321px,129px)}73.26%{transform:translate(24px,177px)}75.61%{transform:translate(195px,177px)}82.96%{transform:translate(204px,177px)}84.43%{transform:translate(213px,177px)}85.90%{transform:translate(222px,177px)}87.37%{transform:translate(231px,177px)}88.83%{transform:translate(240px,177px)}97.65%{transform:translate(24px,225px)}100.00%{transform:translate(195px,225px)}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.a{animation:none;opacity:1}.cur{animation:none}}
+</style>
+<rect x="1" y="1" width="678" height="266" rx="10" fill="#030712" stroke="#1f2937" stroke-width="2"/>
+<path d="M1 11a10 10 0 0 1 10-10h658a10 10 0 0 1 10 10v25H1z" fill="#111827"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f56"/><circle cx="42" cy="19" r="6" fill="#ffbd2e"/><circle cx="62" cy="19" r="6" fill="#27c93f"/>
+<text x="340" y="24" fill="#9ca3af" text-anchor="middle" style="font-size:13px">jeric@portfolio: ~</text>
+<text class="a" y="70" style="animation-delay:0.50s"><tspan x="24 33 42 51 60 69 78 87 96 105 114 123 132 141 150" fill="#FFB547">jeric@portfolio</tspan><tspan x="159 168 177" fill="#9ca3af">:~$</tspan></text>
+<text class="a" x="195" y="70" fill="#4ade80" style="animation-delay:0.80s">w</text>
+<text class="a" x="204" y="70" fill="#4ade80" style="animation-delay:0.88s">h</text>
+<text class="a" x="213" y="70" fill="#4ade80" style="animation-delay:0.95s">o</text>
+<text class="a" x="222" y="70" fill="#4ade80" style="animation-delay:1.02s">a</text>
+<text class="a" x="231" y="70" fill="#4ade80" style="animation-delay:1.10s">m</text>
+<text class="a" x="240" y="70" fill="#4ade80" style="animation-delay:1.17s">i</text>
+<text class="a" y="94" style="animation-delay:1.70s"><tspan x="24 33 42 51 60 78 87 96 105 114 123 141 150 159 168 177 186" fill="#f9fafb" font-weight="700">JericAshleyRulete</tspan></text>
+<text class="a" y="118" style="animation-delay:1.82s"><tspan x="24 33 42 51 60 69 78 87 96 105 123 132 141 159 168 177 186 195 204 213 222 231 249 267 276 285 294 312 321 330 339 348 366 375 384 393 402 411 420 429 438 447 456" fill="#d1d5db">full-stackwebdeveloper·CebuCity,Philippines</tspan></text>
+<text class="a" y="142" style="animation-delay:1.94s"><tspan x="24 33 42 51 60 69 78 87 96 105 114 123 132 141 150" fill="#FFB547">jeric@portfolio</tspan><tspan x="159 168 177" fill="#9ca3af">:~$</tspan></text>
+<text class="a" x="195" y="142" fill="#4ade80" style="animation-delay:2.24s">c</text>
+<text class="a" x="204" y="142" fill="#4ade80" style="animation-delay:2.31s">a</text>
+<text class="a" x="213" y="142" fill="#4ade80" style="animation-delay:2.39s">t</text>
+<text class="a" x="231" y="142" fill="#4ade80" style="animation-delay:2.54s">s</text>
+<text class="a" x="240" y="142" fill="#4ade80" style="animation-delay:2.62s">t</text>
+<text class="a" x="249" y="142" fill="#4ade80" style="animation-delay:2.69s">a</text>
+<text class="a" x="258" y="142" fill="#4ade80" style="animation-delay:2.77s">t</text>
+<text class="a" x="267" y="142" fill="#4ade80" style="animation-delay:2.84s">u</text>
+<text class="a" x="276" y="142" fill="#4ade80" style="animation-delay:2.92s">s</text>
+<text class="a" x="285" y="142" fill="#4ade80" style="animation-delay:2.99s">.</text>
+<text class="a" x="294" y="142" fill="#4ade80" style="animation-delay:3.07s">t</text>
+<text class="a" x="303" y="142" fill="#4ade80" style="animation-delay:3.14s">x</text>
+<text class="a" x="312" y="142" fill="#4ade80" style="animation-delay:3.22s">t</text>
+<text class="a" y="166" style="animation-delay:3.74s"><tspan x="24 42 51 69" fill="#4ade80">[OK]</tspan><tspan x="87 96 105 114 132 141 159 168 177 186 195 204 213 222 231 249 258 267 285 294 303 312 321 330 339 348 357 366 384 393 402 411 420 429 438 447 456 474 483 492 501 510" fill="#d1d5db">opentofront-endandfull-stackdeveloperroles</tspan></text>
+<text class="a" y="190" style="animation-delay:3.86s"><tspan x="24 33 42 51 60 69 78 87 96 105 114 123 132 141 150" fill="#FFB547">jeric@portfolio</tspan><tspan x="159 168 177" fill="#9ca3af">:~$</tspan></text>
+<text class="a" x="195" y="190" fill="#4ade80" style="animation-delay:4.16s">l</text>
+<text class="a" x="204" y="190" fill="#4ade80" style="animation-delay:4.24s">s</text>
+<text class="a" x="222" y="190" fill="#4ade80" style="animation-delay:4.39s">-</text>
+<text class="a" x="231" y="190" fill="#4ade80" style="animation-delay:4.46s">a</text>
+<text class="a" y="214" style="animation-delay:4.99s"><tspan x="24 51 60" fill="#d1d5db">...</tspan><tspan x="87 96 105 114 123 132 141 150 159" fill="#60a5fa">.secrets/</tspan><tspan x="186 195 204 213 222 231 240 249 258 285 294 303 312 321 330 339 348 357 366 375 384 393 402 429 438 447 456 465 474 483 492 501 510" fill="#d1d5db">projects/experience.logskills.txt</tspan><tspan x="537 546 555 564 573 582 591 600" fill="#4ade80">hire-me*</tspan></text>
+<text class="a" y="238" style="animation-delay:5.11s"><tspan x="24 33 42 51 60 69 78 87 96 105 114 123 132 141 150" fill="#FFB547">jeric@portfolio</tspan><tspan x="159 168 177" fill="#9ca3af">:~$</tspan></text>
+<rect class="cur" x="0" y="0" width="9" height="18" fill="#4ade80" fill-opacity=".85"/>
+</svg>

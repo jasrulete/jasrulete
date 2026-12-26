@@ -1,17 +1,31 @@
-## Hi, I'm Jeric Rulete
+<!--
+  Hello, source reader.
 
-Full-stack web developer in Cebu City, Philippines. I build web apps with
-**React, Next.js, TypeScript and PostgreSQL**, and I write the tests that keep
-them working: unit, component and end-to-end.
+  You opened the raw README, which already makes you more thorough than most
+  visitors. This is easter egg 6 of 6, the only one you can't find by clicking.
 
-- **Now:** full-stack contract developer on production SaaS apps: deployments, Stripe billing fixes, auth hardening, code review and automated tests. That work lives in the clients' private repositories, so what you see here is my own projects.
-- **Before:** Software Developer Intern at Mvolo (Netherlands, remote), building the React Native (Expo) mobile app in a TypeScript monorepo.
-- **Education:** BS Computer Science, University of the Philippines Cebu, 2026.
-- **Open to** front-end and full-stack developer roles.
+  If you're hiring, put "view-source" somewhere in your message and I'll know
+  you were here.
+-->
 
-[Portfolio](https://jasrulete.github.io/portfolio/) · [Résumé (PDF)](https://jasrulete.github.io/portfolio/Jeric-Rulete_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/jeric-ashley-rulete-002b23364/) · [rulete.jeric@gmail.com](mailto:rulete.jeric@gmail.com)
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="A terminal types whoami: Jeric Ashley Rulete, full-stack web developer in Cebu City, Philippines. Then cat status.txt: open to front-end and full-stack developer roles. Then ls -a, which lists a .secrets folder.">
+</p>
 
-### Featured work
+<p align="center">
+  <b>Full-stack web developer</b> · React, Next.js, TypeScript, PostgreSQL · Cebu City, Philippines<br>
+  Open to front-end and full-stack developer roles<br>
+  <a href="https://jasrulete.github.io/portfolio/">Portfolio</a> ·
+  <a href="https://jasrulete.github.io/portfolio/Jeric-Rulete_Resume.pdf">Résumé</a> ·
+  <a href="https://www.linkedin.com/in/jeric-ashley-rulete-002b23364/">LinkedIn</a> ·
+  <a href="mailto:rulete.jeric@gmail.com">rulete.jeric@gmail.com</a>
+</p>
+
+<p align="center"><sub>Click a command to run it. Not every command is in the docs.</sub></p>
+
+<details open>
+<summary><code>$ ls projects/</code></summary>
+<br>
 
 | Project | What it shows | Links |
 |---|---|---|
@@ -21,14 +35,137 @@ them working: unit, component and end-to-end.
 | **[Pulse](https://github.com/jasrulete/Idea-Venture-Application)** | Take-home assessment: I took over a broken Next.js + WebRTC app, traced 4 bugs to their root causes and audited 7 security issues, 2 of them critical. | [Live](https://idea-venture-application.vercel.app) · [Code](https://github.com/jasrulete/Idea-Venture-Application) |
 | **[DocChat](https://github.com/jasrulete/RAGbot)** | Chat with a PDF or web page; every answer cites its page. LangChain, Chroma and Llama 3.1 on Groq. | [Live](https://ragbot-ambot.streamlit.app/) · [Code](https://github.com/jasrulete/RAGbot) |
 
-### Tech I use
+</details>
 
-**Front end:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, React Native (Expo), HTML, CSS, Liquid (Shopify)<br>
-**Back end:** Node.js, Express, REST APIs, Prisma, PostgreSQL, SQLite, Python<br>
-**Testing and delivery:** Vitest, Jest, Testing Library, Playwright, Supertest, GitHub Actions, Docker, Vercel
+<details>
+<summary><code>$ cat experience.log</code></summary>
 
-### How I work
+```text
+[2026-07 → now    ]  Full-stack developer (contract) · production SaaS apps
+                     deployments, Stripe billing fixes, auth hardening, code review, tests
+                     client code lives in their private repos, so it doesn't show up here
+
+[2026-06 → 2026-08]  Software Developer Intern · Mvolo (Netherlands, remote)
+                     React Native (Expo) mobile app in a TypeScript pnpm monorepo:
+                     onboarding wizard, day-planning timeline, English/Dutch UI
+
+[2025-06 → 2026-01]  Asset Management Specialist Intern · Lexmark (now Xerox), Cebu City
+                     internal tracking tools for the hardware asset lifecycle
+
+[graduated 2026-07]  BS Computer Science · University of the Philippines Cebu
+                     College Scholar, 2nd semester of A.Y. 2023–24 and 2024–25
+```
+
+</details>
+
+<details>
+<summary><code>$ cat skills.txt</code></summary>
+
+```text
+frontend   React · Next.js · TypeScript · JavaScript · Tailwind CSS
+           React Native (Expo) · HTML · CSS · Liquid (Shopify)
+backend    Node.js · Express · REST APIs · Prisma · PostgreSQL · SQLite · Python
+testing    Vitest · Jest · Testing Library · Playwright · Supertest
+shipping   GitHub Actions · Docker · Vercel · Railway
+```
+
+</details>
+
+<details>
+<summary><code>$ cat how-i-work.md</code></summary>
+<br>
 
 - Tests are part of the feature, and they run in CI.
 - I review my own code for security problems: auth, access control, prompt injection.
 - I write down what didn't work. My [trading research](https://github.com/jasrulete/trading-research) tested 7 strategies over 36 years of data and reports that none beat buy-and-hold.
+
+</details>
+
+<details>
+<summary><code>$ sudo ./hire-me</code></summary>
+
+```text
+[sudo] password for recruiter: ********
+recruiter is in the sudoers file. Proceeding.
+Starting hire-me.service ...................... [ OK ]
+Opening a line to Jeric ....................... [ OK ]
+```
+
+Next step: **[email me](mailto:rulete.jeric@gmail.com)** or [grab the résumé](https://jasrulete.github.io/portfolio/Jeric-Rulete_Resume.pdf).
+
+</details>
+
+<details>
+<summary><code>$ ls -a</code></summary>
+
+```text
+.  ..  .secrets/  projects/  experience.log  skills.txt  hire-me*
+```
+
+<details>
+<summary><code>$ cd .secrets && cat fun-facts.txt</code></summary>
+
+```text
+1. From high school on, I've helped run my family's rice-trading business
+   in Zamboanga City: inventory, deliveries, customers. I still help on breaks.
+
+2. I tested 7 trading strategies on 36 years of market data.
+   The market won. The write-up says so.
+
+3. My thesis made smart-home devices switch between AES-128 and ChaCha20
+   depending on context: 63% faster responses and 27% less energy
+   than static encryption.
+
+4. I wrote a Shopify theme whose cart works with JavaScript turned off.
+
+5. Off the keyboard, I volunteer at events: Geeks on a Beach, MSG, Otakufest.
+```
+
+<details>
+<summary><code>$ ls -a && cat .really-secret</code></summary>
+
+```text
+.  ..  fun-facts.txt  .really-secret
+
+You opened three folds on a GitHub profile.
+That's the thoroughness I look for in a code reviewer, too.
+
+Put "found .really-secret" in your message and I'll know.
+```
+
+</details>
+</details>
+</details>
+
+<details>
+<summary><code>$ rm -rf /</code></summary>
+
+```text
+rm: it is dangerous to operate recursively on '/'
+rm: use --no-preserve-root to override this failsafe
+```
+
+Nice try. Everything here is in git anyway.
+
+</details>
+
+<details>
+<summary><code>$ exit</code></summary>
+
+```text
+logout
+Connection to github.com/jasrulete closed.
+```
+
+Not quite the end: my [portfolio](https://jasrulete.github.io/portfolio/) has a desktop OS mode with a terminal you can actually type into. Try `help`.
+
+</details>
+
+<details>
+<summary><code>$ echo $EASTER_EGGS</code></summary>
+
+```text
+6   (one of them can't be found by clicking)
+```
+
+</details>
